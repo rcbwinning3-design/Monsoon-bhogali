@@ -1,0 +1,1557 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MONSOON BHOGALI — The Taste of Assam, Served with Heart</title>
+  <meta name="description" content="Discover authentic Assamese flavours, comforting meals, traditional Jalpan, artisan bakery treats, and Bhogali-inspired goodness at Monsoon Bhogali, Dergaon Chariali, Golaghat, Assam.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              cream: '#FAF7F2',
+              warmIvory: '#F4EFE6',
+              charcoal: '#1C1B1A',
+              cardDark: '#252422',
+              earth: '#5C3D2E',
+              earthDark: '#3D261D',
+              green: '#2D4A3E',
+              sage: '#4A6B5B',
+              red: '#B33927',
+              redSoft: '#E6533C',
+              gold: '#D4A373'
+            }
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            display: ['"Cinzel"', 'serif'],
+          },
+          boxShadow: {
+            'soft': '0 10px 30px -10px rgba(28, 27, 26, 0.08)',
+            'elevated': '0 20px 40px -15px rgba(28, 27, 26, 0.12)',
+            'glow': '0 0 25px rgba(212, 163, 115, 0.25)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom Utilities & Assamese subtle motifs */
+    .bg-pattern {
+      background-color: #FAF7F2;
+      background-image: radial-gradient(#d4a373 0.6px, transparent 0.6px), radial-gradient(#d4a373 0.6px, #FAF7F2 0.6px);
+      background-size: 24px 24px;
+      background-position: 0 0, 12px 12px;
+      background-opacity: 0.15;
+    }
+    .gamusa-border {
+      background: repeating-linear-gradient(
+        45deg,
+        #B33927,
+        #B33927 6px,
+        #FAF7F2 6px,
+        #FAF7F2 12px
+      );
+    }
+    .glass-nav {
+      background: rgba(250, 247, 242, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .glass-dark {
+      background: rgba(28, 27, 26, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .hide-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .hide-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    @keyframes pulse-subtle {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.85; transform: scale(1.02); }
+    }
+    .animate-subtle {
+      animation: pulse-subtle 4s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="bg-brand-cream text-brand-charcoal font-sans antialiased selection:bg-brand-red selection:text-white">
+
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <div class="bg-brand-charcoal text-brand-warmIvory text-xs sm:text-sm py-2 px-4 border-b border-brand-earth/20 font-medium">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      <div class="flex items-center gap-2 overflow-hidden">
+        <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] uppercase font-bold tracking-wider bg-brand-red text-white">Authentic Assam</span>
+        <span class="truncate">Traditional Bhogali Flavours, Fresh Bakery & Confectionery in Dergaon</span>
+      </div>
+      <div class="hidden md:flex items-center gap-6 text-xs text-brand-warmIvory/80">
+        <div class="flex items-center gap-1.5">
+          <i data-lucide="clock" class="w-3.5 h-3.5 text-brand-gold"></i>
+          <span>10:00 AM – 10:00 PM (Daily)</span>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-red"></i>
+          <span>Dergaon Chariali, Golaghat</span>
+        </div>
+        <div class="flex items-center gap-1 text-brand-gold font-semibold">
+          <i data-lucide="star" class="w-3.5 h-3.5 fill-brand-gold"></i>
+          <span>4.2 (54 Reviews)</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <header class="sticky top-0 z-50 glass-nav border-b border-stone-200/60 transition-all duration-300" id="mainHeader">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <a href="#home" class="flex flex-col items-start group">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-brand-red"></span>
+            <span class="font-display font-bold text-xl sm:text-2xl tracking-widest text-brand-charcoal uppercase group-hover:text-brand-red transition-colors">
+              Monsoon Bhogali
+            </span>
+          </div>
+          <span class="text-[10px] tracking-[0.25em] text-brand-earth uppercase font-semibold pl-4.5 -mt-0.5">
+            Restaurant & Bakery • Assam
+          </span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-brand-charcoal/80">
+          <a href="#home" class="hover:text-brand-red transition-colors py-1 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 hover:after:w-full after:h-0.5 after:bg-brand-red after:transition-all">Home</a>
+          <a href="#about" class="hover:text-brand-red transition-colors py-1 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 hover:after:w-full after:h-0.5 after:bg-brand-red after:transition-all">About</a>
+          <a href="#experience" class="hover:text-brand-red transition-colors py-1 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 hover:after:w-full after:h-0.5 after:bg-brand-red after:transition-all">Experience</a>
+          <a href="#menu" class="hover:text-brand-red transition-colors py-1 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 hover:after:w-full after:h-0.5 after:bg-brand-red after:transition-all">Menu</a>
+          <a href="#gallery" class="hover:text-brand-red transition-colors py-1 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 hover:after:w-full after:h-0.5 after:bg-brand-red after:transition-all">Gallery</a>
+          <a href="#locations" class="hover:text-brand-red transition-colors py-1 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 hover:after:w-full after:h-0.5 after:bg-brand-red after:transition-all">Locations</a>
+          <a href="#reviews" class="hover:text-brand-red transition-colors py-1 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 hover:after:w-full after:h-0.5 after:bg-brand-red after:transition-all">Reviews</a>
+          <a href="#contact" class="hover:text-brand-red transition-colors py-1 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 hover:after:w-full after:h-0.5 after:bg-brand-red after:transition-all">Contact</a>
+        </nav>
+
+        <!-- CTAs & Quick Info -->
+        <div class="hidden sm:flex items-center gap-3">
+          <button onclick="openModal('enquiryModal')" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-brand-red text-white text-sm font-semibold tracking-wide hover:bg-brand-redSoft shadow-sm hover:shadow transition-all duration-200">
+            <i data-lucide="utensils" class="w-4 h-4"></i>
+            <span>Order / Enquire</span>
+          </button>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <div class="flex items-center gap-2 lg:hidden">
+          <button onclick="openModal('enquiryModal')" class="sm:hidden px-3.5 py-1.5 rounded-full bg-brand-red text-white text-xs font-semibold">
+            Enquire
+          </button>
+          <button id="mobileMenuBtn" aria-label="Toggle navigation menu" class="p-2.5 rounded-xl bg-stone-100 text-brand-charcoal hover:bg-stone-200 transition-colors">
+            <i data-lucide="menu" id="menuIcon" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-stone-200 bg-brand-cream/98 px-6 py-6 transition-all duration-300">
+      <div class="flex flex-col space-y-4 text-base font-medium">
+        <a href="#home" class="mobile-nav-link text-brand-charcoal hover:text-brand-red py-1 border-b border-stone-200/50">Home</a>
+        <a href="#about" class="mobile-nav-link text-brand-charcoal hover:text-brand-red py-1 border-b border-stone-200/50">About Monsoon Bhogali</a>
+        <a href="#experience" class="mobile-nav-link text-brand-charcoal hover:text-brand-red py-1 border-b border-stone-200/50">Signature Experience</a>
+        <a href="#menu" class="mobile-nav-link text-brand-charcoal hover:text-brand-red py-1 border-b border-stone-200/50">Explore Menu</a>
+        <a href="#gallery" class="mobile-nav-link text-brand-charcoal hover:text-brand-red py-1 border-b border-stone-200/50">Food & Shop Gallery</a>
+        <a href="#locations" class="mobile-nav-link text-brand-charcoal hover:text-brand-red py-1 border-b border-stone-200/50">Outlets (Dergaon, Bokakhat, Jorhat)</a>
+        <a href="#reviews" class="mobile-nav-link text-brand-charcoal hover:text-brand-red py-1 border-b border-stone-200/50">Guest Reviews</a>
+        <a href="#updates" class="mobile-nav-link text-brand-charcoal hover:text-brand-red py-1 border-b border-stone-200/50">Latest Updates</a>
+        <a href="#contact" class="mobile-nav-link text-brand-charcoal hover:text-brand-red py-1">Contact & Directions</a>
+        
+        <div class="pt-4 flex flex-col gap-3">
+          <button onclick="openModal('enquiryModal')" class="w-full py-3 rounded-xl bg-brand-red text-white text-center font-semibold flex items-center justify-center gap-2 shadow-md">
+            <i data-lucide="phone-call" class="w-4 h-4"></i>
+            <span>Order & Takeaway Enquiry</span>
+          </button>
+          <a href="#directions" class="w-full py-2.5 rounded-xl border border-stone-300 text-stone-700 text-center font-semibold text-sm">
+            Get Directions to Dergaon Outlet
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="home" class="relative pt-6 pb-16 md:pt-12 md:pb-24 overflow-hidden bg-pattern">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          
+          <!-- Left Column / Content -->
+          <div class="lg:col-span-7 space-y-6">
+            <!-- Badges & Status -->
+            <div class="flex flex-wrap items-center gap-2 sm:gap-3">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-green/10 text-brand-green text-xs font-semibold tracking-wide border border-brand-green/20">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                Open Now • 10:00 AM – 10:00 PM
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-gold/15 text-brand-earth text-xs font-semibold">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-red"></i>
+                Dergaon Chariali, Golaghat
+              </span>
+            </div>
+
+            <!-- Main Headline -->
+            <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl text-brand-charcoal font-bold tracking-tight leading-[1.15]">
+              The Taste of Assam, <br>
+              <span class="italic font-normal text-brand-red">Served with Heart.</span>
+            </h1>
+
+            <!-- Supporting copy -->
+            <p class="text-base sm:text-lg text-stone-600 leading-relaxed max-w-2xl">
+              Discover authentic flavours, comforting meals and Bhogali-inspired goodness at <strong>Monsoon Bhogali</strong>. From traditional Assamese staples to handcrafted bakery specialities and celebratory cakes, experience warmth crafted for every table.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="#menu" class="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-brand-charcoal text-white text-base font-semibold hover:bg-brand-red transition-all duration-300 shadow-md hover:shadow-lg transform hover:-translate-y-0.5">
+                <span>View Menu</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+              <a href="#locations" class="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-white text-brand-charcoal border border-stone-300 text-base font-semibold hover:bg-brand-warmIvory hover:border-brand-earth/40 transition-all duration-300 shadow-sm">
+                <i data-lucide="navigation" class="w-4 h-4 text-brand-red"></i>
+                <span>Get Directions</span>
+              </a>
+            </div>
+
+            <!-- Trust Indicators Bar -->
+            <div class="pt-6 border-t border-stone-200/80 grid grid-cols-2 sm:grid-cols-4 gap-4">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-amber-50 border border-amber-200 flex items-center justify-center text-amber-600">
+                  <i data-lucide="star" class="w-5 h-5 fill-amber-400 text-amber-400"></i>
+                </div>
+                <div>
+                  <div class="text-base font-bold text-brand-charcoal">4.2 / 5.0</div>
+                  <div class="text-xs text-stone-500">54+ Google Reviews</div>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-emerald-600">
+                  <i data-lucide="coffee" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="text-base font-bold text-brand-charcoal">Dine-in</div>
+                  <div class="text-xs text-stone-500">& Takeaway Ready</div>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-orange-50 border border-orange-200 flex items-center justify-center text-orange-600">
+                  <i data-lucide="wallet" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="text-base font-bold text-brand-charcoal">₹200 – ₹400</div>
+                  <div class="text-xs text-stone-500">Average For Two</div>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-rose-50 border border-rose-200 flex items-center justify-center text-rose-600">
+                  <i data-lucide="map-pinned" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="text-base font-bold text-brand-charcoal">Assam Presence</div>
+                  <div class="text-xs text-stone-500">Golaghat • Jorhat</div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right Column / Visual Showcase -->
+          <div class="lg:col-span-5 relative">
+            <div class="relative mx-auto max-w-md lg:max-w-none">
+              <!-- Background Decorative Layer -->
+              <div class="absolute -inset-4 rounded-3xl bg-gradient-to-tr from-brand-red/15 via-brand-gold/10 to-brand-green/10 blur-xl"></div>
+              
+              <!-- Main Image Card -->
+              <div class="relative bg-white p-3 rounded-3xl shadow-elevated border border-stone-200/80 overflow-hidden">
+                <div class="relative h-[380px] sm:h-[440px] rounded-2xl overflow-hidden group">
+                  <img 
+                    src="https://dvxrhkgloakisnvqoxgl.supabase.co/storage/v1/object/sign/images/inputs/1787320089485_jd9tzfyeq.webp?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV80NWE1YWU1ZS0xNzg4LTRiMWYtYWM5OC1hMjgwNmQ2OTM4ZWMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJpbWFnZXMvaW5wdXRzLzE3ODczMjAwODk0ODVfamQ5dHpmeWVxLndlYnAiLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg3MzIwMTM5LCJleHAiOjE4MTg4NTYxMzl9.PsVupORVQRIDLck_HEf8DMd6m8dhPXY2mMwbyuV93UU" 
+                    alt="Monsoon Bhogali sweets, bakery counter and modern dining space at Dergaon" 
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                  />
+                  <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                  
+                  <!-- Overlaid details -->
+                  <div class="absolute bottom-4 left-4 right-4 text-white p-3">
+                    <div class="flex items-center justify-between">
+                      <div>
+                        <span class="text-xs tracking-wider uppercase text-brand-gold font-bold">Dergaon Outlet</span>
+                        <h3 class="text-lg font-serif font-bold">Fresh Mithai & Bakery Display</h3>
+                      </div>
+                      <span class="px-2.5 py-1 rounded-md bg-white/20 backdrop-blur-md text-xs font-semibold">Self Service & Dine-in</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Floating Badge 1 -->
+                <div class="absolute top-6 right-6 bg-white/95 backdrop-blur-md px-3.5 py-2 rounded-xl shadow-lg border border-stone-100 flex items-center gap-2">
+                  <span class="w-3 h-3 rounded-full bg-brand-red"></span>
+                  <div class="text-left">
+                    <div class="text-[11px] uppercase tracking-wider text-stone-500 font-bold">Bhogali Special</div>
+                    <div class="text-xs font-bold text-brand-charcoal">Daily Fresh Bakes</div>
+                  </div>
+                </div>
+
+                <!-- Floating Badge 2 -->
+                <div class="absolute -bottom-3 -left-3 sm:bottom-6 sm:-left-6 bg-brand-charcoal text-white p-3.5 rounded-2xl shadow-xl border border-stone-700 flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-xl bg-brand-red/20 text-brand-red flex items-center justify-center">
+                    <i data-lucide="award" class="w-5 h-5 text-brand-redSoft"></i>
+                  </div>
+                  <div>
+                    <div class="text-xs text-stone-400">Assam Food Heritage</div>
+                    <div class="text-sm font-bold text-brand-warmIvory">Loved by 50+ Families Daily</div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST STRIP / STATISTICS HORIZONTAL BAR -->
+    <section class="bg-brand-charcoal text-brand-warmIvory py-8 border-y border-stone-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center divide-x-0 md:divide-x divide-stone-800">
+          <div class="p-2">
+            <div class="font-serif text-3xl sm:text-4xl font-bold text-brand-gold">100%</div>
+            <p class="text-xs sm:text-sm text-stone-400 mt-1 uppercase tracking-wider">Authentic Freshness</p>
+          </div>
+          <div class="p-2">
+            <div class="font-serif text-3xl sm:text-4xl font-bold text-white">4.2 ★</div>
+            <p class="text-xs sm:text-sm text-stone-400 mt-1 uppercase tracking-wider">Verified Google Rating</p>
+          </div>
+          <div class="p-2">
+            <div class="font-serif text-3xl sm:text-4xl font-bold text-brand-gold">4+</div>
+            <p class="text-xs sm:text-sm text-stone-400 mt-1 uppercase tracking-wider">Regional Hubs in Assam</p>
+          </div>
+          <div class="p-2">
+            <div class="font-serif text-3xl sm:text-4xl font-bold text-white">12 Hrs</div>
+            <p class="text-xs sm:text-sm text-stone-400 mt-1 uppercase tracking-wider">Open 10 AM – 10 PM Daily</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDITORIAL BRAND STORY SECTION -->
+    <section id="about" class="py-20 bg-brand-warmIvory/60 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <!-- Image Collage -->
+          <div class="lg:col-span-6 relative">
+            <div class="relative">
+              <div class="rounded-3xl overflow-hidden shadow-elevated border border-stone-200">
+                <img 
+                  src="https://dvxrhkgloakisnvqoxgl.supabase.co/storage/v1/object/sign/images/inputs/1787320087686_xv3g9oeux.webp?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV80NWE1YWU1ZS0xNzg4LTRiMWYtYWM5OC1hMjgwNmQ2OTM4ZWMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJpbWFnZXMvaW5wdXRzLzE3ODczMjAwODc2ODZfeHYzZzlvZXV4LndlYnAiLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg3MzIwMTM5LCJleHAiOjE4MTg4NTYxMzl9.3UoyT_w4YBF32nYofPliWeNai3mDdRGKlcWSdRjuLaY" 
+                  alt="Monsoon Bhogali hospitality and counter" 
+                  class="w-full h-[420px] object-cover"
+                />
+              </div>
+              
+              <!-- Inset Secondary Photo -->
+              <div class="hidden sm:block absolute -bottom-8 -right-8 w-60 h-48 rounded-2xl overflow-hidden border-4 border-white shadow-2xl">
+                <img 
+                  src="https://dvxrhkgloakisnvqoxgl.supabase.co/storage/v1/object/sign/images/inputs/1787320076430_kv3nbe5zx.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV80NWE1YWU1ZS0xNzg4LTRiMWYtYWM5OC1hMjgwNmQ2OTM4ZWMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJpbWFnZXMvaW5wdXRzLzE3ODczMjAwNzY0MzBfa3YzbmJlNXp4LmpwZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3ODczMjAxMzksImV4cCI6MTgxODg1NjEzOX0.jkNcby4oukkwG0s73AYZFd81PQ1glKzbDwtlqpgGp2g" 
+                  alt="Traditional Assamese delicacies" 
+                  class="w-full h-full object-cover"
+                />
+              </div>
+
+              <!-- Cultural Motif Tag -->
+              <div class="absolute top-4 left-4 bg-brand-charcoal/90 text-brand-warmIvory text-xs px-3.5 py-1.5 rounded-full flex items-center gap-2 backdrop-blur-sm">
+                <span class="w-2 h-2 rounded-full bg-brand-red"></span>
+                <span>Rooted in Assam's Rich Soil</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Story Text -->
+          <div class="lg:col-span-6 space-y-6 lg:pl-6">
+            <div class="inline-flex items-center gap-2 text-brand-red font-semibold text-xs tracking-widest uppercase">
+              <span class="h-px w-6 bg-brand-red"></span>
+              Our Essence & Heritage
+            </div>
+
+            <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl text-brand-charcoal font-bold leading-tight">
+              Rooted in Assam. <br>
+              <span class="italic text-brand-earth font-normal">Made for Every Table.</span>
+            </h2>
+
+            <p class="text-stone-700 leading-relaxed text-base sm:text-lg">
+              At <strong>Monsoon Bhogali</strong>, food is more than sustenance — it is a vibrant expression of Assamese celebration, seasonal rhythm, and heartfelt hospitality. Named with reverence to <em>Bhogali</em>, the spirit of feasting and community, we blend age-old traditions with modern culinary comfort.
+            </p>
+
+            <p class="text-stone-600 leading-relaxed text-sm sm:text-base">
+              Whether you are stopping by for a comforting afternoon meal, picking up freshly prepared traditional snacks, choosing celebration cakes for loved ones, or enjoying high tea with friends in Dergaon, our kitchen prepares every recipe with pure ingredients, cleanliness, and authentic taste.
+            </p>
+
+            <!-- Key pillars -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-3">
+              <div class="p-4 rounded-2xl bg-white border border-stone-200/80">
+                <div class="w-8 h-8 rounded-lg bg-brand-green/10 text-brand-green flex items-center justify-center mb-2 font-bold">
+                  <i data-lucide="sparkles" class="w-4 h-4"></i>
+                </div>
+                <h3 class="font-bold text-sm text-brand-charcoal">Authentic Assamese Touch</h3>
+                <p class="text-xs text-stone-500 mt-1">Honouring traditional flavours and regional breakfast recipes.</p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-white border border-stone-200/80">
+                <div class="w-8 h-8 rounded-lg bg-brand-red/10 text-brand-red flex items-center justify-center mb-2 font-bold">
+                  <i data-lucide="cake" class="w-4 h-4"></i>
+                </div>
+                <h3 class="font-bold text-sm text-brand-charcoal">Artisan Bakery & Sweets</h3>
+                <p class="text-xs text-stone-500 mt-1">Fresh daily bakes, festive mithai, pastries, and customized cakes.</p>
+              </div>
+            </div>
+
+            <div class="pt-2">
+              <a href="#locations" class="inline-flex items-center gap-2 text-sm font-bold text-brand-charcoal hover:text-brand-red transition-colors group">
+                <span>Explore our regional presence in Golaghat, Bokakhat & Jorhat</span>
+                <i data-lucide="arrow-right" class="w-4 h-4 transform group-hover:translate-x-1 transition-transform"></i>
+              </a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIGNATURE EXPERIENCE SECTION -->
+    <section id="experience" class="py-20 bg-brand-cream border-t border-stone-200/60">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Section Header -->
+        <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+          <span class="text-brand-red text-xs uppercase tracking-widest font-bold">What We Offer</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-charcoal">A Taste Worth Coming Back For</h2>
+          <p class="text-stone-600 text-sm sm:text-base">
+            From hearty lunch thalis and aromatic breakfast jalpan to decadent pastries and highway refreshment, each corner of Monsoon Bhogali offers comfort.
+          </p>
+        </div>
+
+        <!-- Experience Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          
+          <!-- Card 1 -->
+          <div class="group bg-white rounded-3xl p-6 border border-stone-200 shadow-soft hover:shadow-elevated transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="relative h-52 rounded-2xl overflow-hidden mb-6">
+                <img 
+                  src="https://dvxrhkgloakisnvqoxgl.supabase.co/storage/v1/object/sign/images/inputs/1787320078489_pdxcy0qdj.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV80NWE1YWU1ZS0xNzg4LTRiMWYtYWM5OC1hMjgwNmQ2OTM4ZWMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJpbWFnZXMvaW5wdXRzLzE3ODczMjAwNzg0ODlfcGR4Y3kwcWRqLmpwZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3ODczMjAxMzksImV4cCI6MTgxODg1NjEzOX0.JX7fJqPzx7WPkAilzz5JnK1b9t6XZ-HUFbsXvpHZCPc" 
+                  alt="Authentic Assamese meals and main courses" 
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <span class="absolute top-3 left-3 bg-brand-charcoal/85 text-white text-[11px] font-semibold px-2.5 py-1 rounded-md">
+                  Dine-in Special
+                </span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-brand-charcoal mb-2">Authentic Assamese & Comfort Meals</h3>
+              <p class="text-stone-600 text-sm leading-relaxed">
+                Wholesome meals cooked with traditional North-East flavours. Savor authentic gravies, seasonal vegetable preparations, fragrant rice, and refreshing sides made for genuine local comfort.
+              </p>
+            </div>
+            <div class="pt-6 mt-6 border-t border-stone-100 flex items-center justify-between text-xs text-brand-earth font-semibold">
+              <span>Price: ₹200 – ₹400 for two</span>
+              <span class="flex items-center gap-1 text-brand-red"><i data-lucide="check" class="w-3.5 h-3.5"></i> Daily Fresh</span>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="group bg-white rounded-3xl p-6 border border-stone-200 shadow-soft hover:shadow-elevated transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="relative h-52 rounded-2xl overflow-hidden mb-6">
+                <img 
+                  src="https://dvxrhkgloakisnvqoxgl.supabase.co/storage/v1/object/sign/images/inputs/1787320083426_svkt7dk6h.webp?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV80NWE1YWU1ZS0xNzg4LTRiMWYtYWM5OC1hMjgwNmQ2OTM4ZWMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJpbWFnZXMvaW5wdXRzLzE3ODczMjAwODM0MjZfc3ZrdDdkazZoLndlYnAiLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg3MzIwMTM5LCJleHAiOjE4MTg4NTYxMzl9.yepa0LsYu2235oPZDCP-SJvXs7uSz_PYZ1L4s2hwzmI" 
+                  alt="Bakery, cakes, and sweets at Monsoon Bhogali" 
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <span class="absolute top-3 left-3 bg-brand-red/90 text-white text-[11px] font-semibold px-2.5 py-1 rounded-md">
+                  Bakery & Cake Shop
+                </span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-brand-charcoal mb-2">Artisanal Bakery & Celebration Cakes</h3>
+              <p class="text-stone-600 text-sm leading-relaxed">
+                From fluffy cream cakes, celebration birthday cakes, tea loaves, to rich traditional Indian mithai and bhogali sweets displayed in our hygienic, modern glass counters.
+              </p>
+            </div>
+            <div class="pt-6 mt-6 border-t border-stone-100 flex items-center justify-between text-xs text-brand-earth font-semibold">
+              <span>Custom Cakes on Order</span>
+              <span class="flex items-center gap-1 text-brand-green"><i data-lucide="check" class="w-3.5 h-3.5"></i> 100% Fresh Bakes</span>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="group bg-white rounded-3xl p-6 border border-stone-200 shadow-soft hover:shadow-elevated transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="relative h-52 rounded-2xl overflow-hidden mb-6">
+                <img 
+                  src="https://dvxrhkgloakisnvqoxgl.supabase.co/storage/v1/object/sign/images/inputs/1787320085631_5m2eourja.webp?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV80NWE1YWU1ZS0xNzg4LTRiMWYtYWM5OC1hMjgwNmQ2OTM4ZWMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJpbWFnZXMvaW5wdXRzLzE3ODczMjAwODU2MzFfNW0yZW91cmphLndlYnAiLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg3MzIwMTM5LCJleHAiOjE4MTg4NTYxMzl9.jHyRNRGsy-uTtlIuu_F985oGd_4DckNB4li4l75-gro" 
+                  alt="Highway Snacks & Tea stop at Dergaon Chariali" 
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <span class="absolute top-3 left-3 bg-brand-green/90 text-white text-[11px] font-semibold px-2.5 py-1 rounded-md">
+                  Quick Bites & Travel
+                </span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-brand-charcoal mb-2">Breakfast Jalpan, Snacks & Takeaway</h3>
+              <p class="text-stone-600 text-sm leading-relaxed">
+                The perfect stop in Dergaon Chariali for travellers and locals alike. Grab quick crunchy savouries, packaged Assamese snacks, hot Assam chai, coffee, and quick takeaways on the go.
+              </p>
+            </div>
+            <div class="pt-6 mt-6 border-t border-stone-100 flex items-center justify-between text-xs text-brand-earth font-semibold">
+              <span>Fast Takeaway Ready</span>
+              <span class="flex items-center gap-1 text-brand-red"><i data-lucide="check" class="w-3.5 h-3.5"></i> Travel Friendly</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- INTERACTIVE MENU SECTION -->
+    <section id="menu" class="py-20 bg-brand-warmIvory/80 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Section Header -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+          <div>
+            <span class="text-brand-red text-xs uppercase tracking-widest font-bold">Culinary Offerings</span>
+            <h2 class="font-serif text-3xl sm:text-5xl font-bold text-brand-charcoal mt-1">Made Fresh. Served with Love.</h2>
+            <p class="text-stone-600 text-sm sm:text-base mt-2 max-w-xl">
+              Explore our curated selection of Assamese favourites, comforting main courses, breakfast jalpan, and freshly baked delights.
+            </p>
+          </div>
+          
+          <div class="flex items-center gap-3">
+            <span class="text-xs text-stone-500 bg-white/80 border border-stone-200 px-3 py-1.5 rounded-full font-medium">
+              ₹200–₹400 Average Budget
+            </span>
+            <button onclick="openModal('enquiryModal')" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-charcoal text-white text-xs font-semibold hover:bg-brand-red transition-colors">
+              <i data-lucide="shopping-bag" class="w-3.5 h-3.5"></i>
+              <span>Order Takeaway</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Menu Category Filter Tabs -->
+        <div class="flex items-center gap-2 overflow-x-auto pb-4 mb-8 hide-scrollbar" id="menuTabs">
+          <button onclick="filterMenu('all')" class="menu-tab-btn active-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all whitespace-nowrap bg-brand-charcoal text-white shadow-sm" data-cat="all">
+            All Specialities
+          </button>
+          <button onclick="filterMenu('assamese')" class="menu-tab-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all whitespace-nowrap bg-white text-stone-700 hover:bg-stone-100" data-cat="assamese">
+            Assamese Favourites
+          </button>
+          <button onclick="filterMenu('jalpan')" class="menu-tab-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all whitespace-nowrap bg-white text-stone-700 hover:bg-stone-100" data-cat="jalpan">
+            Breakfast & Jalpan
+          </button>
+          <button onclick="filterMenu('mains')" class="menu-tab-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all whitespace-nowrap bg-white text-stone-700 hover:bg-stone-100" data-cat="mains">
+            Main Course
+          </button>
+          <button onclick="filterMenu('bakery')" class="menu-tab-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all whitespace-nowrap bg-white text-stone-700 hover:bg-stone-100" data-cat="bakery">
+            Bakery, Cakes & Desserts
+          </button>
+          <button onclick="filterMenu('snacks')" class="menu-tab-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all whitespace-nowrap bg-white text-stone-700 hover:bg-stone-100" data-cat="snacks">
+            Snacks & Beverages
+          </button>
+        </div>
+
+        <!-- Menu Items Grid (Dynamically filtered) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="menuGrid">
+          
+          <!-- Item 1 -->
+          <div class="menu-item bg-white p-5 rounded-2xl border border-stone-200/90 shadow-sm hover:shadow-md transition-all flex flex-col justify-between" data-category="assamese">
+            <div>
+              <div class="flex items-start justify-between gap-3 mb-2">
+                <div>
+                  <span class="inline-block px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-amber-100 text-amber-800 mb-1">Traditional</span>
+                  <h4 class="font-serif font-bold text-lg text-brand-charcoal">Bhogali Assamese Special Thali</h4>
+                </div>
+                <span class="text-xs font-bold text-brand-red bg-brand-red/10 px-2 py-1 rounded">Chef Special</span>
+              </div>
+              <p class="text-xs sm:text-sm text-stone-600 leading-relaxed mb-4">
+                A comforting assortment of authentic regional dishes, seasonal sabzi, aromatic Joha rice, dal, pitika, and regional chutneys.
+              </p>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-stone-100 text-xs">
+              <span class="text-stone-500 font-medium">Available: Lunch & Dinner</span>
+              <button onclick="openModal('enquiryModal')" class="text-brand-red font-bold hover:underline flex items-center gap-1">
+                Enquire <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="menu-item bg-white p-5 rounded-2xl border border-stone-200/90 shadow-sm hover:shadow-md transition-all flex flex-col justify-between" data-category="jalpan">
+            <div>
+              <div class="flex items-start justify-between gap-3 mb-2">
+                <div>
+                  <span class="inline-block px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-emerald-100 text-emerald-800 mb-1">Morning Jalpan</span>
+                  <h4 class="font-serif font-bold text-lg text-brand-charcoal">Traditional Assamese Jalpan Platter</h4>
+                </div>
+                <span class="text-xs font-bold text-brand-green bg-brand-green/10 px-2 py-1 rounded">Morning Fav</span>
+              </div>
+              <p class="text-xs sm:text-sm text-stone-600 leading-relaxed mb-4">
+                Traditional Bora saul, chira or muri served with thick curd (doi) and rich natural gur (jaggery) — the pure Assamese soul start.
+              </p>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-stone-100 text-xs">
+              <span class="text-stone-500 font-medium">Served 10:00 AM – 1:00 PM</span>
+              <button onclick="openModal('enquiryModal')" class="text-brand-red font-bold hover:underline flex items-center gap-1">
+                Enquire <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="menu-item bg-white p-5 rounded-2xl border border-stone-200/90 shadow-sm hover:shadow-md transition-all flex flex-col justify-between" data-category="bakery">
+            <div>
+              <div class="flex items-start justify-between gap-3 mb-2">
+                <div>
+                  <span class="inline-block px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-rose-100 text-rose-800 mb-1">Bakery & Cake</span>
+                  <h4 class="font-serif font-bold text-lg text-brand-charcoal">Celebration Custom Cakes & Pastries</h4>
+                </div>
+                <span class="text-xs font-bold text-brand-red bg-brand-red/10 px-2 py-1 rounded">Custom Order</span>
+              </div>
+              <p class="text-xs sm:text-sm text-stone-600 leading-relaxed mb-4">
+                Freshly baked sponges, rich chocolate truffles, black forest, pineapple and custom birthday cakes made fresh in our Dergaon bakehouse.
+              </p>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-stone-100 text-xs">
+              <span class="text-stone-500 font-medium">Same-Day / Pre-order</span>
+              <button onclick="openModal('enquiryModal')" class="text-brand-red font-bold hover:underline flex items-center gap-1">
+                Customize <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="menu-item bg-white p-5 rounded-2xl border border-stone-200/90 shadow-sm hover:shadow-md transition-all flex flex-col justify-between" data-category="mains">
+            <div>
+              <div class="flex items-start justify-between gap-3 mb-2">
+                <div>
+                  <span class="inline-block px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-orange-100 text-orange-800 mb-1">North-East Comfort</span>
+                  <h4 class="font-serif font-bold text-lg text-brand-charcoal">Comfort Main Course Meals</h4>
+                </div>
+                <span class="text-xs font-bold text-stone-700 bg-stone-100 px-2 py-1 rounded">Popular</span>
+              </div>
+              <p class="text-xs sm:text-sm text-stone-600 leading-relaxed mb-4">
+                Rich aromatic curries, seasonal vegetable gravies, freshly cooked flatbreads, and aromatic rice platters prepared fresh for lunch and dinner.
+              </p>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-stone-100 text-xs">
+              <span class="text-stone-500 font-medium">Dine-in & Takeaway</span>
+              <button onclick="openModal('enquiryModal')" class="text-brand-red font-bold hover:underline flex items-center gap-1">
+                Enquire <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Item 5 -->
+          <div class="menu-item bg-white p-5 rounded-2xl border border-stone-200/90 shadow-sm hover:shadow-md transition-all flex flex-col justify-between" data-category="snacks">
+            <div>
+              <div class="flex items-start justify-between gap-3 mb-2">
+                <div>
+                  <span class="inline-block px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-yellow-100 text-yellow-800 mb-1">Snacks Counter</span>
+                  <h4 class="font-serif font-bold text-lg text-brand-charcoal">Assamese Savouries & Chai Bites</h4>
+                </div>
+                <span class="text-xs font-bold text-stone-700 bg-stone-100 px-2 py-1 rounded">Quick Bite</span>
+              </div>
+              <p class="text-xs sm:text-sm text-stone-600 leading-relaxed mb-4">
+                Crispy namkeens, freshly fried snacks, packaged local chips, patties, and biscuits perfect to accompany a steaming cup of Assam tea.
+              </p>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-stone-100 text-xs">
+              <span class="text-stone-500 font-medium">Counter Self-Service</span>
+              <button onclick="openModal('enquiryModal')" class="text-brand-red font-bold hover:underline flex items-center gap-1">
+                Enquire <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Item 6 -->
+          <div class="menu-item bg-white p-5 rounded-2xl border border-stone-200/90 shadow-sm hover:shadow-md transition-all flex flex-col justify-between" data-category="bakery">
+            <div>
+              <div class="flex items-start justify-between gap-3 mb-2">
+                <div>
+                  <span class="inline-block px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-purple-100 text-purple-800 mb-1">Sweets & Mithai</span>
+                  <h4 class="font-serif font-bold text-lg text-brand-charcoal">Bhogali Sweets & Mithai Gift Boxes</h4>
+                </div>
+                <span class="text-xs font-bold text-brand-gold bg-brand-gold/15 px-2 py-1 rounded">Festive</span>
+              </div>
+              <p class="text-xs sm:text-sm text-stone-600 leading-relaxed mb-4">
+                Assorted traditional sweets, gulab jamun, rasgulla, barfi, and seasonal festival packs ready for gifting and family celebrations.
+              </p>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-stone-100 text-xs">
+              <span class="text-stone-500 font-medium">Box Packing Available</span>
+              <button onclick="openModal('enquiryModal')" class="text-brand-red font-bold hover:underline flex items-center gap-1">
+                Order Box <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Bottom Note -->
+        <div class="mt-12 text-center p-6 bg-white/70 rounded-2xl border border-stone-200 max-w-2xl mx-auto">
+          <p class="text-xs sm:text-sm text-stone-600">
+            <strong class="text-brand-charcoal">Looking for our full daily specials menu or bulk catering for celebrations?</strong> <br>
+            Visit our counter at Dergaon Chariali or call ahead for quick takeaways and fresh party cake reservations.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PHOTO GALLERY / MASONRY WITH TABS -->
+    <section id="gallery" class="py-20 bg-brand-cream border-t border-stone-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Header -->
+        <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+          <span class="text-brand-red text-xs uppercase tracking-widest font-bold">Visual Tour</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-charcoal">Inside Monsoon Bhogali</h2>
+          <p class="text-stone-600 text-sm sm:text-base">
+            Glimpse into our vibrant sweet counters, modern bakery displays, hygienic dining spaces, and comforting preparations.
+          </p>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+          
+          <!-- Image 1 (Asset 1 - Store Interior Counter) -->
+          <div class="group relative rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 sm:col-span-2 h-72 cursor-pointer" onclick="openLightbox('https://dvxrhkgloakisnvqoxgl.supabase.co/storage/v1/object/sign/images/inputs/1787320089485_jd9tzfyeq.webp?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV80NWE1YWU1ZS0xNzg4LTRiMWYtYWM5OC1hMjgwNmQ2OTM4ZWMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJpbWFnZXMvaW5wdXRzLzE3ODczMjAwODk0ODVfamQ5dHpmeWVxLndlYnAiLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg3MzIwMTM5LCJleHAiOjE4MTg4NTYxMzl9.PsVupORVQRIDLck_HEf8DMd6m8dhPXY2mMwbyuV93UU', 'Dergaon Outlet — Sweets & Snacks Glass Displays')">
+            <img 
+              src="https://dvxrhkgloakisnvqoxgl.supabase.co/storage/v1/object/sign/images/inputs/1787320089485_jd9tzfyeq.webp?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV80NWE1YWU1ZS0xNzg4LTRiMWYtYWM5OC1hMjgwNmQ2OTM4ZWMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJpbWFnZXMvaW5wdXRzLzE3ODczMjAwODk0ODVfamQ5dHpmeWVxLndlYnAiLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg3MzIwMTM5LCJleHAiOjE4MTg4NTYxMzl9.PsVupORVQRIDLck_HEf8DMd6m8dhPXY2mMwbyuV93UU" 
+              alt="Monsoon Bhogali sweet and bakery glass displays" 
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent opacity-90 group-hover:opacity-100 transition-opacity"></div>
+            <div class="absolute bottom-4 left-4 right-4 text-white">
+              <span class="text-[11px] uppercase tracking-wider text-brand-gold font-bold">Dergaon Counter</span>
+              <p class="font-serif font-bold text-base sm:text-lg">Modern Sweet & Snack Display Counters</p>
+            </div>
+          </div>
+
+          <!-- Image 2 (Asset 2) -->
+          <div class="group relative rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 h-72 cursor-pointer" onclick="openLightbox('https://dvxrhkgloakisnvqoxgl.supabase.co/storage/v1/object/sign/images/inputs/1787320076430_kv3nbe5zx.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV80NWE1YWU1ZS0xNzg4LTRiMWYtYWM5OC1hMjgwNmQ2OTM4ZWMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJpbWFnZXMvaW5wdXRzLzE3ODczMjAwNzY0MzBfa3YzbmJlNXp4LmpwZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3ODczMjAxMzksImV4cCI6MTgxODg1NjEzOX0.jkNcby4oukkwG0s73AYZFd81PQ1glKzbDwtlqpgGp2g', 'Traditional Flavours of Assam')">
+            <img 
+              src="https://dvxrhkgloakisnvqoxgl.supabase.co/storage/v1/object/sign/images/inputs/1787320076430_kv3nbe5zx.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV80NWE1YWU1ZS0xNzg4LTRiMWYtYWM5OC1hMjgwNmQ2OTM4ZWMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJpbWFnZXMvaW5wdXRzLzE3ODczMjAwNzY0MzBfa3YzbmJlNXp4LmpwZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3ODczMjAxMzksImV4cCI6MTgxODg1NjEzOX0.jkNcby4oukkwG0s73AYZFd81PQ1glKzbDwtlqpgGp2g" 
+              alt="Assamese Traditional Food" 
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent opacity-90 group-hover:opacity-100 transition-opacity"></div>
+            <div class="absolute bottom-4 left-4 right-4 text-white">
+              <span class="text-[11px] uppercase tracking-wider text-brand-gold font-bold">Heritage Taste</span>
+              <p class="font-serif font-bold text-sm sm:text-base">Authentic Flavours</p>
+            </div>
+          </div>
+
+          <!-- Image 3 (Asset 3) -->
+          <div class="group relative rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 h-72 cursor-pointer" onclick="openLightbox('https://dvxrhkgloakisnvqoxgl.supabase.co/storage/v1/object/sign/images/inputs/1787320078489_pdxcy0qdj.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV80NWE1YWU1ZS0xNzg4LTRiMWYtYWM5OC1hMjgwNmQ2OTM4ZWMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJpbWFnZXMvaW5wdXRzLzE3ODczMjAwNzg0ODlfcGR4Y3kwcWRqLmpwZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3ODczMjAxMzksImV4cCI6MTgxODg1NjEzOX0.JX7fJqPzx7WPkAilzz5JnK1b9t6XZ-HUFbsXvpHZCPc', 'Comfort Dining Experience')">
+            <img 
+              src="https://dvxrhkgloakisnvqoxgl.supabase.co/storage/v1/object/sign/images/inputs/1787320078489_pdxcy0qdj.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV80NWE1YWU1ZS0xNzg4LTRiMWYtYWM5OC1hMjgwNmQ2OTM4ZWMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJpbWFnZXMvaW5wdXRzLzE3ODczMjAwNzg0ODlfcGR4Y3kwcWRqLmpwZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3ODczMjAxMzksImV4cCI6MTgxODg1NjEzOX0.JX7fJqPzx7WPkAilzz5JnK1b9t6XZ-HUFbsXvpHZCPc" 
+              alt="Dining Experience" 
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent opacity-90 group-hover:opacity-100 transition-opacity"></div>
+            <div class="absolute bottom-4 left-4 right-4 text-white">
+              <span class="text-[11px] uppercase tracking-wider text-brand-gold font-bold">Dine-in</span>
+              <p class="font-serif font-bold text-sm sm:text-base">Freshly Cooked Meals</p>
+            </div>
+          </div>
+
+          <!-- Image 4 (Asset 4) -->
+          <div class="group relative rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 h-72 cursor-pointer" onclick="openLightbox('https://dvxrhkgloakisnvqoxgl.supabase.co/storage/v1/object/sign/images/inputs/1787320079937_xe17qrr1p.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV80NWE1YWU1ZS0xNzg4LTRiMWYtYWM5OC1hMjgwNmQ2OTM4ZWMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJpbWFnZXMvaW5wdXRzLzE3ODczMjAwNzk5MzdfeGUxN3FycjFwLmpwZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3ODczMjAxMzksImV4cCI6MTgxODg1NjEzOX0.MxbV-ewtBFIFBS2Yjgfd3OOtxdih_QZMJzw5mdHYneI', 'Culinary Craftsmanship')">
+            <img 
+              src="https://dvxrhkgloakisnvqoxgl.supabase.co/storage/v1/object/sign/images/inputs/1787320079937_xe17qrr1p.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV80NWE1YWU1ZS0xNzg4LTRiMWYtYWM5OC1hMjgwNmQ2OTM4ZWMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJpbWFnZXMvaW5wdXRzLzE3ODczMjAwNzk5MzdfeGUxN3FycjFwLmpwZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3ODczMjAxMzksImV4cCI6MTgxODg1NjEzOX0.MxbV-ewtBFIFBS2Yjgfd3OOtxdih_QZMJzw5mdHYneI" 
+              alt="Signature Specials" 
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent opacity-90 group-hover:opacity-100 transition-opacity"></div>
+            <div class="absolute bottom-4 left-4 right-4 text-white">
+              <span class="text-[11px] uppercase tracking-wider text-brand-gold font-bold">Kitchen Craft</span>
+              <p class="font-serif font-bold text-sm sm:text-base">Assamese Recipes</p>
+            </div>
+          </div>
+
+          <!-- Image 5 (Asset 5) -->
+          <div class="group relative rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 h-72 cursor-pointer" onclick="openLightbox('https://dvxrhkgloakisnvqoxgl.supabase.co/storage/v1/object/sign/images/inputs/1787320081475_kna6x5ant.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV80NWE1YWU1ZS0xNzg4LTRiMWYtYWM5OC1hMjgwNmQ2OTM4ZWMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJpbWFnZXMvaW5wdXRzLzE3ODczMjAwODE0NzVfa25hNng1YW50LmpwZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3ODczMjAxMzksImV4cCI6MTgxODg1NjEzOX0.iHcjUTviOehGI6IVO5nWKlmUTJXYHBxWfCVgi28KXa4', 'Festive Delights')">
+            <img 
+              src="https://dvxrhkgloakisnvqoxgl.supabase.co/storage/v1/object/sign/images/inputs/1787320081475_kna6x5ant.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV80NWE1YWU1ZS0xNzg4LTRiMWYtYWM5OC1hMjgwNmQ2OTM4ZWMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJpbWFnZXMvaW5wdXRzLzE3ODczMjAwODE0NzVfa25hNng1YW50LmpwZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3ODczMjAxMzksImV4cCI6MTgxODg1NjEzOX0.iHcjUTviOehGI6IVO5nWKlmUTJXYHBxWfCVgi28KXa4" 
+              alt="Festive Delights" 
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent opacity-90 group-hover:opacity-100 transition-opacity"></div>
+            <div class="absolute bottom-4 left-4 right-4 text-white">
+              <span class="text-[11px] uppercase tracking-wider text-brand-gold font-bold">Seasonal</span>
+              <p class="font-serif font-bold text-sm sm:text-base">Bhogali Festivities</p>
+            </div>
+          </div>
+
+          <!-- Image 6 (Asset 6) -->
+          <div class="group relative rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 sm:col-span-2 h-72 cursor-pointer" onclick="openLightbox('https://dvxrhkgloakisnvqoxgl.supabase.co/storage/v1/object/sign/images/inputs/1787320083426_svkt7dk6h.webp?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV80NWE1YWU1ZS0xNzg4LTRiMWYtYWM5OC1hMjgwNmQ2OTM4ZWMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJpbWFnZXMvaW5wdXRzLzE3ODczMjAwODM0MjZfc3ZrdDdkazZoLndlYnAiLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg3MzIwMTM5LCJleHAiOjE4MTg4NTYxMzl9.yepa0LsYu2235oPZDCP-SJvXs7uSz_PYZ1L4s2hwzmI', 'Bakery & Cake Delicacies')">
+            <img 
+              src="https://dvxrhkgloakisnvqoxgl.supabase.co/storage/v1/object/sign/images/inputs/1787320083426_svkt7dk6h.webp?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV80NWE1YWU1ZS0xNzg4LTRiMWYtYWM5OC1hMjgwNmQ2OTM4ZWMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJpbWFnZXMvaW5wdXRzLzE3ODczMjAwODM0MjZfc3ZrdDdkazZoLndlYnAiLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg3MzIwMTM5LCJleHAiOjE4MTg4NTYxMzl9.yepa0LsYu2235oPZDCP-SJvXs7uSz_PYZ1L4s2hwzmI" 
+              alt="Bakery Display" 
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent opacity-90 group-hover:opacity-100 transition-opacity"></div>
+            <div class="absolute bottom-4 left-4 right-4 text-white">
+              <span class="text-[11px] uppercase tracking-wider text-brand-gold font-bold">Bakery Counter</span>
+              <p class="font-serif font-bold text-base sm:text-lg">Fresh Bakes, Pastries & Celebration Cakes</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- REVIEWS SECTION ("Loved by Our Guests") -->
+    <section id="reviews" class="py-20 bg-brand-warmIvory/60 border-t border-stone-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Header -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+          <div>
+            <div class="flex items-center gap-2 mb-2">
+              <div class="flex text-amber-500">
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              </div>
+              <span class="text-xs font-bold text-stone-700">4.2 out of 5.0 (54 Reviews)</span>
+            </div>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-charcoal">Loved by Our Guests</h2>
+            <p class="text-stone-600 text-sm sm:text-base mt-1">Real feedback from locals and travellers across Assam.</p>
+          </div>
+
+          <button onclick="openModal('reviewModal')" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-stone-300 bg-white text-brand-charcoal text-xs sm:text-sm font-semibold hover:bg-brand-charcoal hover:text-white transition-all">
+            <i data-lucide="message-square-plus" class="w-4 h-4 text-brand-red"></i>
+            <span>Write a Review</span>
+          </button>
+        </div>
+
+        <!-- Review Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          
+          <!-- Review 1 -->
+          <div class="bg-white p-6 rounded-3xl border border-stone-200/90 shadow-soft flex flex-col justify-between">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between">
+                <div class="flex text-amber-500 gap-0.5">
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                </div>
+                <span class="text-[11px] text-stone-400 font-medium">Google Review</span>
+              </div>
+              <p class="text-stone-700 text-sm leading-relaxed italic">
+                "One of the best stops in Dergaon Chariali! The sweets and bakery items are always super fresh, and the staff is very polite. We always pick up boxes of sweets whenever we pass Golaghat district."
+              </p>
+            </div>
+            <div class="pt-4 mt-6 border-t border-stone-100 flex items-center gap-3">
+              <div class="w-9 h-9 rounded-full bg-brand-earth/10 text-brand-earth flex items-center justify-center font-bold text-xs">
+                PB
+              </div>
+              <div>
+                <h4 class="text-xs font-bold text-brand-charcoal">Pranjal B.</h4>
+                <p class="text-[11px] text-stone-500">Local Guide • Golaghat</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 2 -->
+          <div class="bg-white p-6 rounded-3xl border border-stone-200/90 shadow-soft flex flex-col justify-between">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between">
+                <div class="flex text-amber-500 gap-0.5">
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                </div>
+                <span class="text-[11px] text-stone-400 font-medium">Google Review</span>
+              </div>
+              <p class="text-stone-700 text-sm leading-relaxed italic">
+                "Great dining experience with family. Affordable pricing (approx ₹200-₹400 for a satisfying meal) and clean premises. The bakery counter has wonderful birthday cakes."
+              </p>
+            </div>
+            <div class="pt-4 mt-6 border-t border-stone-100 flex items-center gap-3">
+              <div class="w-9 h-9 rounded-full bg-brand-green/10 text-brand-green flex items-center justify-center font-bold text-xs">
+                MD
+              </div>
+              <div>
+                <h4 class="text-xs font-bold text-brand-charcoal">Manash Deka</h4>
+                <p class="text-[11px] text-stone-500">Dine-in Guest • Dergaon</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 3 -->
+          <div class="bg-white p-6 rounded-3xl border border-stone-200/90 shadow-soft flex flex-col justify-between">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between">
+                <div class="flex text-amber-500 gap-0.5">
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-stone-300 text-stone-300"></i>
+                </div>
+                <span class="text-[11px] text-stone-400 font-medium">Google Review</span>
+              </div>
+              <p class="text-stone-700 text-sm leading-relaxed italic">
+                "Very convenient takeaway counter and spacious interior. Tried their evening tea and snacks combo. Authentic Bhogali spirit and hearty hospitality!"
+              </p>
+            </div>
+            <div class="pt-4 mt-6 border-t border-stone-100 flex items-center gap-3">
+              <div class="w-9 h-9 rounded-full bg-brand-red/10 text-brand-red flex items-center justify-center font-bold text-xs">
+                RG
+              </div>
+              <div>
+                <h4 class="text-xs font-bold text-brand-charcoal">Rupjyoti Gogoi</h4>
+                <p class="text-[11px] text-stone-500">Traveller • Jorhat Route</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- BRAND PRESENCE & LOCATIONS SECTION -->
+    <section id="locations" class="py-20 bg-brand-charcoal text-brand-warmIvory relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        
+        <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+          <span class="text-brand-gold text-xs uppercase tracking-widest font-bold">Regional Network</span>
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white">Our Presence Across Assam</h2>
+          <p class="text-stone-400 text-sm sm:text-base">
+            Serving authentic flavours, fresh sweets, and bakery treats across Upper Assam with our primary flagship in Dergaon Chariali.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          
+          <!-- Outlets List / Cards -->
+          <div class="lg:col-span-7 space-y-4">
+            
+            <!-- Primary Flagship Card (Dergaon Chariali) -->
+            <div class="p-6 rounded-3xl bg-brand-cardDark border-2 border-brand-red/60 relative group hover:border-brand-red transition-colors">
+              <div class="absolute -top-3 right-6 bg-brand-red text-white text-[11px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+                Flagship Restaurant & Bakery
+              </div>
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <div class="flex items-center gap-2">
+                    <i data-lucide="map-pin" class="w-5 h-5 text-brand-red"></i>
+                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-white">Dergaon Chariali</h3>
+                  </div>
+                  <p class="text-brand-gold text-xs font-semibold mt-1">Golaghat District, Assam</p>
+                  <p class="text-stone-300 text-sm mt-3 leading-relaxed">
+                    Our flagship hub featuring full dine-in restaurant services, self-service mithai & snack display counters, and daily fresh bakehouse.
+                  </p>
+                  
+                  <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 mt-4 text-xs text-stone-400">
+                    <div>
+                      <span class="block text-white font-semibold">Hours:</span>
+                      10:00 AM – 10:00 PM
+                    </div>
+                    <div>
+                      <span class="block text-white font-semibold">Services:</span>
+                      Dine-in • Takeaway
+                    </div>
+                    <div>
+                      <span class="block text-white font-semibold">Price:</span>
+                      ₹200 – ₹400
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-6 pt-4 border-t border-stone-700/60 flex flex-wrap items-center justify-between gap-3">
+                <span class="inline-flex items-center gap-1.5 text-xs text-emerald-400">
+                  <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                  Open Today for Dine-in & Takeaway
+                </span>
+                <button onclick="openModal('enquiryModal')" class="px-4 py-2 rounded-full bg-brand-red text-white text-xs font-bold hover:bg-brand-redSoft transition-colors">
+                  Contact Dergaon Outlet
+                </button>
+              </div>
+            </div>
+
+            <!-- Regional Outlets -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              
+              <div class="p-5 rounded-2xl bg-brand-cardDark border border-stone-700/60">
+                <div class="flex items-center gap-1.5 text-brand-gold text-xs font-bold uppercase tracking-wider mb-1">
+                  <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-red"></i>
+                  Bokakhat
+                </div>
+                <h4 class="font-bold text-white text-base">Bokakhat Presence</h4>
+                <p class="text-xs text-stone-400 mt-2">Connecting Kaziranga travellers with authentic Bhogali snacks and packaged sweets.</p>
+              </div>
+
+              <div class="p-5 rounded-2xl bg-brand-cardDark border border-stone-700/60">
+                <div class="flex items-center gap-1.5 text-brand-gold text-xs font-bold uppercase tracking-wider mb-1">
+                  <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-red"></i>
+                  Golaghat Town
+                </div>
+                <h4 class="font-bold text-white text-base">Golaghat Hub</h4>
+                <p class="text-xs text-stone-400 mt-2">Serving central Golaghat with celebratory cakes and regional delicacy orders.</p>
+              </div>
+
+              <div class="p-5 rounded-2xl bg-brand-cardDark border border-stone-700/60">
+                <div class="flex items-center gap-1.5 text-brand-gold text-xs font-bold uppercase tracking-wider mb-1">
+                  <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-red"></i>
+                  Jorhat
+                </div>
+                <h4 class="font-bold text-white text-base">Jorhat Presence</h4>
+                <p class="text-xs text-stone-400 mt-2">Brand outreach and catering connections for the cultural heartland of Assam.</p>
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- Map / Opening Hours Visual Card -->
+          <div class="lg:col-span-5 space-y-6">
+            <div class="p-6 rounded-3xl bg-brand-cardDark border border-stone-700/80 shadow-2xl space-y-6">
+              
+              <div class="flex items-center justify-between border-b border-stone-700 pb-4">
+                <div>
+                  <h4 class="font-serif text-lg font-bold text-white">Dergaon Chariali Hub</h4>
+                  <p class="text-xs text-stone-400">Convenient Highway & Town Access</p>
+                </div>
+                <div class="w-10 h-10 rounded-xl bg-brand-red/20 text-brand-red flex items-center justify-center">
+                  <i data-lucide="compass" class="w-5 h-5 text-brand-redSoft"></i>
+                </div>
+              </div>
+
+              <!-- Stylized Simulated Map Container -->
+              <div class="relative h-48 rounded-2xl bg-stone-900 border border-stone-700 overflow-hidden flex items-center justify-center p-4 text-center">
+                <div class="absolute inset-0 opacity-20 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:16px_16px]"></div>
+                
+                <!-- Map Node Graphic -->
+                <div class="relative z-10 space-y-2">
+                  <div class="inline-flex p-3 rounded-full bg-brand-red text-white shadow-glow animate-bounce">
+                    <i data-lucide="map-pin" class="w-6 h-6"></i>
+                  </div>
+                  <div class="text-sm font-bold text-white">Monsoon Bhogali, Dergaon</div>
+                  <p class="text-[11px] text-stone-400 max-w-xs">Located prominently at Dergaon Chariali, Golaghat, Assam</p>
+                </div>
+              </div>
+
+              <!-- Schedule Grid -->
+              <div class="space-y-2 text-xs">
+                <div class="flex justify-between py-2 border-b border-stone-800">
+                  <span class="text-stone-400">Monday – Sunday</span>
+                  <span class="font-bold text-brand-gold">10:00 AM – 10:00 PM</span>
+                </div>
+                <div class="flex justify-between py-2 border-b border-stone-800">
+                  <span class="text-stone-400">Dine-in Service</span>
+                  <span class="text-white font-medium">Available All Day</span>
+                </div>
+                <div class="flex justify-between py-2">
+                  <span class="text-stone-400">Takeaway & Bakery Counter</span>
+                  <span class="text-white font-medium">Instant Counter Service</span>
+                </div>
+              </div>
+
+              <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-xl bg-white text-brand-charcoal text-center font-bold text-xs flex items-center justify-center gap-2 hover:bg-brand-warmIvory transition-colors">
+                <i data-lucide="navigation" class="w-4 h-4 text-brand-red"></i>
+                <span>Open in Google Maps</span>
+              </a>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- UPDATES & ANNOUNCEMENTS SECTION -->
+    <section id="updates" class="py-16 bg-brand-warmIvory border-t border-stone-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-center justify-between mb-8 gap-4">
+          <div>
+            <span class="text-brand-red text-xs uppercase tracking-widest font-bold">News & Seasonal Highlights</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-brand-charcoal">Latest from Monsoon Bhogali</h2>
+          </div>
+          <span class="text-xs text-stone-500">Updated for the current season in Assam</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm">
+            <span class="text-[10px] uppercase font-bold text-brand-red tracking-wider">Special Announcement</span>
+            <h3 class="font-serif text-lg font-bold text-brand-charcoal mt-1 mb-2">Fresh Bhogali Sweets Counter Restocked</h3>
+            <p class="text-xs text-stone-600 leading-relaxed mb-4">
+              Our display counters are brimming with fresh traditional Assamese savouries, laddoos, pitha assortments and rich milk sweets.
+            </p>
+            <div class="text-[11px] text-stone-400 font-medium">Dergaon Flagship • Available Daily</div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm">
+            <span class="text-[10px] uppercase font-bold text-brand-green tracking-wider">Celebration Order</span>
+            <h3 class="font-serif text-lg font-bold text-brand-charcoal mt-1 mb-2">Custom Birthday & Event Cakes</h3>
+            <p class="text-xs text-stone-600 leading-relaxed mb-4">
+              Order fresh eggless and premium celebration cakes with customized flavor and design for your family moments in Golaghat & Dergaon.
+            </p>
+            <div class="text-[11px] text-stone-400 font-medium">Bakery Section • Pre-order Accepted</div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm">
+            <span class="text-[10px] uppercase font-bold text-brand-earth tracking-wider">Traveller Convenience</span>
+            <h3 class="font-serif text-lg font-bold text-brand-charcoal mt-1 mb-2">Quick Takeaway & Snack Packs</h3>
+            <p class="text-xs text-stone-600 leading-relaxed mb-4">
+              Heading towards Kaziranga, Jorhat or Guwahati? Grab travel-friendly meal boxes and fresh Assam tea at our Dergaon Chariali stop.
+            </p>
+            <div class="text-[11px] text-stone-400 font-medium">Highway Stop • Quick Parking Access</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONVERSION / CONTACT & CTA SECTION ("Come Hungry. Leave Happy.") -->
+    <section id="contact" class="py-20 bg-brand-cream relative">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        
+        <div class="bg-brand-charcoal text-brand-warmIvory rounded-3xl p-8 sm:p-14 shadow-2xl relative overflow-hidden">
+          <!-- Background glow -->
+          <div class="absolute -right-20 -top-20 w-80 h-80 rounded-full bg-brand-red/20 blur-3xl pointer-events-none"></div>
+          <div class="absolute -left-20 -bottom-20 w-80 h-80 rounded-full bg-brand-gold/15 blur-3xl pointer-events-none"></div>
+
+          <div class="relative z-10 space-y-6 max-w-2xl mx-auto">
+            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 text-brand-gold text-xs font-semibold uppercase tracking-widest">
+              <i data-lucide="heart" class="w-3.5 h-3.5 text-brand-red"></i>
+              Experience True Assamese Hospitality
+            </span>
+
+            <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white tracking-tight">
+              Come Hungry. <br class="sm:hidden">
+              <span class="italic text-brand-gold">Leave Happy.</span>
+            </h2>
+
+            <p class="text-stone-300 text-sm sm:text-base leading-relaxed">
+              Whether you are planning a family lunch, craving evening chai with hot snacks, or looking for freshly baked celebratory cakes, we are ready to welcome you at <strong>Monsoon Bhogali</strong>.
+            </p>
+
+            <div class="pt-4 flex flex-wrap items-center justify-center gap-4">
+              <button onclick="openModal('enquiryModal')" class="px-8 py-4 rounded-full bg-brand-red text-white font-bold text-sm sm:text-base hover:bg-brand-redSoft transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 flex items-center gap-2">
+                <i data-lucide="phone-call" class="w-4 h-4"></i>
+                <span>Enquire & Order Now</span>
+              </button>
+              
+              <a href="#locations" class="px-8 py-4 rounded-full bg-white/10 text-white font-bold text-sm sm:text-base hover:bg-white/20 transition-all border border-white/20 flex items-center gap-2">
+                <i data-lucide="map-pin" class="w-4 h-4 text-brand-gold"></i>
+                <span>View Dergaon Location</span>
+              </a>
+            </div>
+
+            <div class="pt-8 border-t border-stone-700/80 grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs text-stone-400">
+              <div>
+                <span class="text-white font-semibold block mb-0.5">Primary Location</span>
+                Dergaon Chariali, Golaghat
+              </div>
+              <div>
+                <span class="text-white font-semibold block mb-0.5">Opening Schedule</span>
+                10:00 AM – 10:00 PM Daily
+              </div>
+              <div>
+                <span class="text-white font-semibold block mb-0.5">Average Spend</span>
+                ₹200 – ₹400 for Two
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-brand-charcoal text-stone-400 pt-16 pb-12 border-t border-stone-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-stone-800">
+        
+        <!-- Brand Info -->
+        <div class="lg:col-span-5 space-y-4">
+          <div class="flex items-center gap-2">
+            <span class="w-3 h-3 rounded-full bg-brand-red"></span>
+            <span class="font-display font-bold text-2xl tracking-widest text-white uppercase">
+              Monsoon Bhogali
+            </span>
+          </div>
+          <p class="text-xs tracking-widest text-brand-gold uppercase font-semibold">
+            Restaurant & Bakery • Dergaon, Assam
+          </p>
+          <p class="text-sm text-stone-400 max-w-sm leading-relaxed">
+            Celebrating the rich culinary traditions of Assam with authentic meals, regional jalpan, delectable fresh pastries, celebratory cakes, and warm community hospitality.
+          </p>
+          
+          <div class="pt-2 flex items-center gap-3">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-stone-800 text-stone-300 text-xs border border-stone-700">
+              <i data-lucide="star" class="w-3.5 h-3.5 text-amber-400 fill-amber-400"></i>
+              4.2 Rating (54 Google Reviews)
+            </span>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="lg:col-span-3 space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-widest text-white">Quick Navigation</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#home" class="hover:text-brand-gold transition-colors">Home & Overview</a></li>
+            <li><a href="#about" class="hover:text-brand-gold transition-colors">About Our Story</a></li>
+            <li><a href="#menu" class="hover:text-brand-gold transition-colors">Food & Bakery Menu</a></li>
+            <li><a href="#gallery" class="hover:text-brand-gold transition-colors">Photo Showcase</a></li>
+            <li><a href="#locations" class="hover:text-brand-gold transition-colors">Outlets (Dergaon, Bokakhat, Jorhat)</a></li>
+            <li><a href="#reviews" class="hover:text-brand-gold transition-colors">Guest Testimonials</a></li>
+          </ul>
+        </div>
+
+        <!-- Regional Presence & Hours -->
+        <div class="lg:col-span-4 space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-widest text-white">Outlets & Service</h4>
+          <div class="space-y-2 text-sm">
+            <p><strong class="text-white">Flagship Outlet:</strong> Dergaon Chariali, Golaghat, Assam</p>
+            <p><strong class="text-white">Regional Touchpoints:</strong> Bokakhat, Golaghat, Jorhat</p>
+            <p><strong class="text-white">Operating Hours:</strong> 10:00 AM – 10:00 PM (Daily)</p>
+            <p><strong class="text-white">Offerings:</strong> Assamese Dishes, Breakfast Jalpan, Bakery & Custom Cakes, Snacks & Beverages</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Copyright & Gamusa Accent -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-stone-500 gap-4">
+        <div>
+          © 2026 Monsoon Bhogali. All rights reserved. Crafted with Assamese warmth.
+        </div>
+        <div class="flex items-center gap-4">
+          <span>Dine-in • Takeaway</span>
+          <span>•</span>
+          <span>Dergaon Chariali, Assam</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL: ORDER / ENQUIRY / CAKE CUSTOMIZATION -->
+  <div id="enquiryModal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm transition-opacity">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative border border-stone-200">
+      <button onclick="closeModal('enquiryModal')" class="absolute top-5 right-5 p-2 rounded-full bg-stone-100 hover:bg-stone-200 text-stone-600 transition-colors">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <div class="mb-6">
+        <div class="flex items-center gap-2 text-brand-red text-xs font-bold uppercase tracking-wider mb-1">
+          <i data-lucide="utensils" class="w-4 h-4"></i>
+          <span>Monsoon Bhogali Service Desk</span>
+        </div>
+        <h3 class="font-serif text-2xl font-bold text-brand-charcoal">Order or Table Enquiry</h3>
+        <p class="text-xs sm:text-sm text-stone-600 mt-1">
+          Send a quick message for takeaway packaging, custom celebration cake bookings, or table information.
+        </p>
+      </div>
+
+      <form id="enquiryForm" onsubmit="handleEnquirySubmit(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-stone-700 uppercase mb-1">Your Full Name</label>
+          <input type="text" required placeholder="e.g. Rupesh Bora" class="w-full px-4 py-2.5 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-brand-red focus:ring-1 focus:ring-brand-red transition-all">
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-bold text-stone-700 uppercase mb-1">Contact Number</label>
+            <input type="tel" required placeholder="e.g. 98XXXXXXXX" class="w-full px-4 py-2.5 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-brand-red focus:ring-1 focus:ring-brand-red transition-all">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-stone-700 uppercase mb-1">Service Type</label>
+            <select class="w-full px-4 py-2.5 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-brand-red focus:ring-1 focus:ring-brand-red transition-all bg-white">
+              <option value="takeaway">Takeaway Order</option>
+              <option value="cake">Custom Bakery / Cake Order</option>
+              <option value="dinein">Dine-in Enquiry</option>
+              <option value="bulk">Bulk / Festive Sweets Pack</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-stone-700 uppercase mb-1">Location of Preference</label>
+          <select class="w-full px-4 py-2.5 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-brand-red focus:ring-1 focus:ring-brand-red transition-all bg-white">
+            <option value="dergaon">Dergaon Chariali (Flagship)</option>
+            <option value="bokakhat">Bokakhat</option>
+            <option value="golaghat">Golaghat</option>
+            <option value="jorhat">Jorhat</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-stone-700 uppercase mb-1">Note or Requirements</label>
+          <textarea rows="3" placeholder="Tell us about your cake flavour, number of guests, or special takeaway request..." class="w-full px-4 py-2.5 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-brand-red focus:ring-1 focus:ring-brand-red transition-all"></textarea>
+        </div>
+
+        <button type="submit" class="w-full py-3.5 rounded-xl bg-brand-red text-white text-sm font-bold tracking-wide hover:bg-brand-redSoft transition-all shadow-md">
+          Submit Enquiry
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: WRITE A REVIEW -->
+  <div id="reviewModal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm transition-opacity">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl relative border border-stone-200">
+      <button onclick="closeModal('reviewModal')" class="absolute top-5 right-5 p-2 rounded-full bg-stone-100 hover:bg-stone-200 text-stone-600 transition-colors">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <div class="mb-5">
+        <div class="flex items-center gap-2 text-brand-gold text-xs font-bold uppercase tracking-wider mb-1">
+          <i data-lucide="star" class="w-4 h-4 fill-brand-gold"></i>
+          <span>Guest Feedback</span>
+        </div>
+        <h3 class="font-serif text-2xl font-bold text-brand-charcoal">Share Your Experience</h3>
+        <p class="text-xs sm:text-sm text-stone-600 mt-1">
+          Help others discover Monsoon Bhogali's hospitality.
+        </p>
+      </div>
+
+      <form id="reviewForm" onsubmit="handleReviewSubmit(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-stone-700 uppercase mb-1">Rating</label>
+          <div class="flex gap-2 text-amber-400">
+            <button type="button" onclick="setRating(1)" class="star-btn"><i data-lucide="star" class="w-6 h-6 fill-amber-400"></i></button>
+            <button type="button" onclick="setRating(2)" class="star-btn"><i data-lucide="star" class="w-6 h-6 fill-amber-400"></i></button>
+            <button type="button" onclick="setRating(3)" class="star-btn"><i data-lucide="star" class="w-6 h-6 fill-amber-400"></i></button>
+            <button type="button" onclick="setRating(4)" class="star-btn"><i data-lucide="star" class="w-6 h-6 fill-amber-400"></i></button>
+            <button type="button" onclick="setRating(5)" class="star-btn"><i data-lucide="star" class="w-6 h-6 fill-amber-400"></i></button>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-stone-700 uppercase mb-1">Your Name</label>
+          <input type="text" required placeholder="e.g. Debabrata Saikia" class="w-full px-4 py-2.5 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-brand-red focus:ring-1 focus:ring-brand-red">
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-stone-700 uppercase mb-1">Your Review</label>
+          <textarea required rows="3" placeholder="What did you enjoy most about the food and service?" class="w-full px-4 py-2.5 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-brand-red focus:ring-1 focus:ring-brand-red"></textarea>
+        </div>
+
+        <button type="submit" class="w-full py-3.5 rounded-xl bg-brand-charcoal text-white text-sm font-bold tracking-wide hover:bg-brand-red transition-all">
+          Submit Review
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX MODAL FOR GALLERY PREVIEW -->
+  <div id="lightboxModal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-black/90 backdrop-blur-md transition-opacity" onclick="closeLightbox()">
+    <div class="relative max-w-4xl w-full p-2" onclick="event.stopPropagation()">
+      <button onclick="closeLightbox()" class="absolute -top-12 right-0 p-2 text-white/80 hover:text-white">
+        <i data-lucide="x" class="w-8 h-8"></i>
+      </button>
+      <div class="rounded-2xl overflow-hidden bg-stone-900 border border-stone-700 shadow-2xl">
+        <img id="lightboxImg" src="" alt="" class="w-full max-h-[75vh] object-contain mx-auto">
+        <div class="p-4 bg-stone-950 text-white flex justify-between items-center">
+          <p id="lightboxCaption" class="text-sm font-medium"></p>
+          <span class="text-xs text-stone-400">Monsoon Bhogali</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div id="toastNotification" class="fixed bottom-6 right-6 z-50 hidden max-w-sm w-full bg-brand-charcoal text-white p-4 rounded-2xl shadow-2xl border border-stone-700 flex items-center gap-3 transition-all duration-300 transform translate-y-4">
+    <div class="w-8 h-8 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">
+      <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+    </div>
+    <div class="text-xs">
+      <div class="font-bold text-white" id="toastTitle">Success</div>
+      <div class="text-stone-300" id="toastMessage">Your request has been received.</div>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT LOGIC -->
+  <script>
+    // Initialize Lucide icons
+    lucide.createIcons();
+
+    // Mobile Navigation Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuIcon = document.getElementById('menuIcon');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      if (isHidden) {
+        mobileMenu.classList.remove('hidden');
+        menuIcon.setAttribute('data-lucide', 'x');
+      } else {
+        mobileMenu.classList.add('hidden');
+        menuIcon.setAttribute('data-lucide', 'menu');
+      }
+      lucide.createIcons();
+    });
+
+    // Close mobile nav on link click
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuIcon.setAttribute('data-lucide', 'menu');
+        lucide.createIcons();
+      });
+    });
+
+    // Menu Category Filtering
+    function filterMenu(category) {
+      const tabs = document.querySelectorAll('.menu-tab-btn');
+      tabs.forEach(tab => {
+        if (tab.dataset.cat === category) {
+          tab.classList.add('bg-brand-charcoal', 'text-white', 'shadow-sm');
+          tab.classList.remove('bg-white', 'text-stone-700');
+        } else {
+          tab.classList.remove('bg-brand-charcoal', 'text-white', 'shadow-sm');
+          tab.classList.add('bg-white', 'text-stone-700');
+        }
+      });
+
+      const items = document.querySelectorAll('.menu-item');
+      items.forEach(item => {
+        if (category === 'all' || item.dataset.category === category) {
+          item.style.display = 'flex';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    }
+
+    // Modal Handlers
+    function openModal(id) {
+      document.getElementById(id).classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+      lucide.createIcons();
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.add('hidden');
+      document.body.style.overflow = 'auto';
+    }
+
+    // Lightbox Handlers
+    function openLightbox(src, caption) {
+      const modal = document.getElementById('lightboxModal');
+      const img = document.getElementById('lightboxImg');
+      const captionElem = document.getElementById('lightboxCaption');
+      
+      img.src = src;
+      captionElem.innerText = caption;
+      modal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+      lucide.createIcons();
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightboxModal').classList.add('hidden');
+      document.body.style.overflow = 'auto';
+    }
+
+    // Toast Notification helper
+    function showToast(title, message) {
+      const toast = document.getElementById('toastNotification');
+      document.getElementById('toastTitle').innerText = title;
+      document.getElementById('toastMessage').innerText = message;
+      
+      toast.classList.remove('hidden');
+      setTimeout(() => {
+        toast.classList.remove('translate-y-4');
+      }, 50);
+
+      setTimeout(() => {
+        toast.classList.add('translate-y-4');
+        setTimeout(() => toast.classList.add('hidden'), 300);
+      }, 4000);
+    }
+
+    // Form Submissions
+    function handleEnquirySubmit(e) {
+      e.preventDefault();
+      closeModal('enquiryModal');
+      showToast('Enquiry Received!', 'Thank you! Monsoon Bhogali team will contact you shortly.');
+      e.target.reset();
+    }
+
+    function handleReviewSubmit(e) {
+      e.preventDefault();
+      closeModal('reviewModal');
+      showToast('Thank You!', 'Your review has been submitted for verification.');
+      e.target.reset();
+    }
+
+    function setRating(stars) {
+      const buttons = document.querySelectorAll('.star-btn i');
+      buttons.forEach((star, index) => {
+        if (index < stars) {
+          star.classList.add('fill-amber-400');
+        } else {
+          star.classList.remove('fill-amber-400');
+        }
+      });
+    }
+
+    // Header scroll background change
+    window.addEventListener('scroll', () => {
+      const header = document.getElementById('mainHeader');
+      if (window.scrollY > 40) {
+        header.classList.add('shadow-sm');
+      } else {
+        header.classList.remove('shadow-sm');
+      }
+    });
+  </script>
+</body>
+</html>
