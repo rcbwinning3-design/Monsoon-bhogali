@@ -1,0 +1,41 @@
+/* Custom Utilities & Assamese subtle motifs */
+    .bg-pattern {
+      background-color: #FAF7F2;
+      background-image: radial-gradient(#d4a373 0.6px, transparent 0.6px), radial-gradient(#d4a373 0.6px, #FAF7F2 0.6px);
+      background-size: 24px 24px;
+      background-position: 0 0, 12px 12px;
+      background-opacity: 0.15;
+    }
+    .gamusa-border {
+      background: repeating-linear-gradient(
+        45deg,
+        #B33927,
+        #B33927 6px,
+        #FAF7F2 6px,
+        #FAF7F2 12px
+      );
+    }
+    .glass-nav {
+      background: rgba(250, 247, 242, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .glass-dark {
+      background: rgba(28, 27, 26, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .hide-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .hide-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    @keyframes pulse-subtle {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.85; transform: scale(1.02); }
+    }
+    .animate-subtle {
+      animation: pulse-subtle 4s ease-in-out infinite;
+    }
